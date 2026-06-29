@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+
+  cowrie:
+
+    image: cowrie/cowrie:latest
+
+    container_name: cowrie
+
+    restart: unless-stopped
+
+    ports:
+      - "2222:2222"
+      - "2223:2223"
+
+    volumes:
+      - ./cowrie-data/etc:/cowrie/cowrie-git/etc
+      - ./cowrie-data/var:/cowrie/cowrie-git/var
