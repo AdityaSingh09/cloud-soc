@@ -1,0 +1,3 @@
+cowrie-data/var/
+.env
+*.log
